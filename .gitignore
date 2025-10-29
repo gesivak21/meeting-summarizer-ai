@@ -1,0 +1,38 @@
+# ==============================
+# 🧠 Meeting Summarizer AI
+
+# ==============================
+
+# 🔒 Core proprietary source files
+config.py
+summarizer_assistant.py
+summarize_ai.py
+app_gradio.py
+
+# 🧩 Environment variables
+.env
+
+# 🎥 Media files
+*.mp4
+
+# 🧮 Jupyter notebooks (not needed for production)
+*.ipynb
+
+# 🧠 Cache & build artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 🧪 Logs & temp data
+*.log
+*.tmp
+*.json
+
+# 🧱 System or IDE files
+.DS_Store
+.vscode/
+.idea/
+
+
+# ==============================
