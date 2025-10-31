@@ -6,13 +6,22 @@ Built with **Streamlit**, this app simplifies post-meeting workflows by generati
 
 ---
 
-## 🎥 Demo Preview
+<h2>🎥 Demo Preview</h2>
 
 <p align="center">
-  <img src="https://github.com/gesivak21/meeting-summarizer-ai/blob/master/demo.gif" width="800" alt="Meeting Summarizer Demo">
+  <a href="https://www.youtube.com/watch?v=3WrZMzqpFTc" target="_blank">
+    <img src="https://img.youtube.com/vi/3WrZMzqpFTc/hqdefault.jpg" 
+         alt="Meeting Summarizer Demo" 
+         width="800"
+         style="border-radius: 8px; cursor: pointer;">
+  </a>
 </p>
 
-🎯 *Watch how the app converts a YouTube meeting into a transcript, summary, and actionable insights — all in one click!*
+<p align="center">
+  🎯 <em>Watch how the app converts a YouTube meeting into a transcript, summary, and actionable insights — all in one click!</em><br>
+  ▶️ <strong><a href="https://www.youtube.com/watch?v=3WrZMzqpFTc" target="_blank">Watch Full Demo on YouTube</a></strong>
+</p>
+
 
 ---
 
