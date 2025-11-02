@@ -12,8 +12,6 @@ Built with **Streamlit**, this app simplifies post-meeting workflows by generati
 
 👉 **[🎬 View Full Demo](https://gesivak21.github.io/MyPortfolio/projects/meeting-summarizer-demo.html)**
 
-👉 **[🎬 View Full Demo](https://gesivak21.github.io/MyPortfolio/projects/meeting-summarizer-demo.html)**
-
 ---
 
 ## 🚀 Features
