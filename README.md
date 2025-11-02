@@ -161,8 +161,6 @@ This prevents re-downloading and re-transcribing audio for the same video.
 
 ## 👩‍💻 Author
 
-**G. Siva Kumar**
-📧 [gesivak21@example.com](mailto:gesivak21@gmail.com)
-🌐 [GitHub](https://github.com/gesivak21/Portfolio)
+**G. Siva Kumar** | 📧 [gesivak21@example.com](mailto:gesivak21@gmail.com) | 🌐 [GitHub](https://github.com/gesivak21/Portfolio)
 
 
